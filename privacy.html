@@ -116,6 +116,8 @@
     <ul>
       <li><code>android.permission.INTERNET</code>（网络访问权限）：仅在您主动填写并启用自建智能家居中枢（如 Home Assistant）、个人通知 Webhook 或自行配置的大模型对话服务时，由车机直接向您指定的服务端发起请求。若不配置相关地址，本应用核心功能完全在车机离线运行。</li>
       <li><code>android.permission.RECORD_AUDIO</code>（麦克风录音权限）：仅在您主动点击或触发车端语音交互功能时采集语音指令，用于当次交互识别；本应用绝不进行后台静默录音，亦不保留或向开发者上传录音文件。</li>
+      <li><code>android.permission.ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>（位置权限）：仅在车机本地实时计算车辆与您自行设置的家庭坐标之间的直线距离（用于“距家小于 3 公里自动触发带娃回家备房”场景）；定位坐标仅于车机本地内存计算，绝不上传至开发者服务器。</li>
+      <li><code>android.permission.FOREGROUND_SERVICE</code> / <code>POST_NOTIFICATIONS</code>（前台服务与通知权限）：用于在您切换至全屏导航等其他车载应用时，持续在后台守护后排安全座椅防遗忘状态，并在挂 P 挡开门时及时弹出本地安全提醒通知。</li>
     </ul>
 
     <h2>四、用户自配置第三方服务说明</h2>
